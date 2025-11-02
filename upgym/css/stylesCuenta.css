@@ -1,0 +1,92 @@
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+    }
+
+    .cuenta-container {
+      width: 100%;
+      max-width: 320px;
+      padding: 20px;
+      text-align: center;
+     
+    }
+
+    .logo {
+      width: 250px;
+      margin: 10px auto;
+    }
+
+    .volver {
+      text-align: left;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .volver a {
+      color: #0051ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .icono-usuario {
+      width: 150px;
+      margin: 10px auto 20px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    input {
+      width: 93%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #0051ff;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .btncontra {
+      display: inline-block;
+      width: 100%;
+      padding-bottom: 10px;
+      padding-top: 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #0051ff;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 10px;
+      text-decoration: none;
+    }
+
+    .btn-rojo {
+      background-color: red;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }

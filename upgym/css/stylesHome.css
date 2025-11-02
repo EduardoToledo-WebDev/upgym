@@ -1,0 +1,167 @@
+@font-face {
+    font-family:'Poppins';
+    src: url('../fonts/Poppins-Regular.ttf'); 
+    font-weight: normal;
+    font-style: normal;
+
+}
+@font-face {
+    font-family:'Bebas';
+    src: url('../fonts/BebasNeue-Regular.ttf'); 
+    font-weight: normal;
+    font-style: normal;
+
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+    
+  width: auto;
+  height: 100dvh;
+  
+  padding: 20px;
+  text-align: left;
+ 
+
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+
+
+.user-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.bienvenida {
+  color: #0051ff;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 10px 0;
+  line-height: 1.2;
+  font-family: Bebas;
+  letter-spacing: 3px;
+}
+
+.nombre {
+  font-size: 40px;
+  display: inline-block;
+  font-family: Bebas;
+  line-height: 1.2;
+}
+
+.racha-card {
+  background-color: #ff9800;
+  border-radius: 4px;
+  padding: 15px;
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.racha-label {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.racha-num {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 0;
+  color: #e10068;
+}
+
+.subtitulo {
+  font-size: 25px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  background-color: #006eff;
+  border: none;
+  color: white;
+  padding: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  display: block;
+  text-align: center;
+  text-decoration: none; /* <- quita subrayado */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.instruccion {
+  font-size: 20px;
+  margin-top: 15px;
+  color: #222;
+}
+.logo-img {
+   height: 100px;
+    width: 200px;
+    margin-top: 0;
+    
+ 
+}
+.flash-message {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  animation: fade-in-out 3s forwards;
+}
+
+.flash-message.error {
+  background-color: #e74c3c;
+}
+
+@keyframes fade-in-out {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+

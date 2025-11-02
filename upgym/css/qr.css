@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.qr-container {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 16px;
+  color: #111;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#reader {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #e2e5ea;
+}
+
+.qr-result {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+.btn-cancelar {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #0051ff;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-cancelar:active {
+  transform: scale(0.97);
+}

@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  width: 280px;
+  height: 500px;
+  display: flex;
+  margin-top: 0px;
+  flex-direction: column;
+  gap: 15px;
+ 
+}
+
+.logo-login {
+  width: 240px;
+  height: 100px;
+  margin: 0 auto 10px auto;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #101010;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 92%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  
+}
+
+.password-container {
+  position: relative;
+  
+}
+
+.password-container input {
+  width: 92%;
+ 
+}
+
+.toggle-password {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+  color: #888;
+}
+
+.botones-login {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.btn-login,
+.btn-register {
+  flex: 1;
+  padding: 10px;
+  margin-right: 10px;
+  background-color: #0055ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-register {
+  margin-right: 0;
+}
+
+.btn-login:active,
+.btn-register:active {
+  transform: scale(0.97);
+}
+/* Estilo para mensaje de error */
+.error-msg {
+  color: red;
+  font-size: 14px;
+  margin: -5px 0 5px 0;
+  text-align: center;
+}
+
+/* Quitar subrayado del botón de registro si es <a> */
+.btn-register {
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  line-height: 40px;
+}
+.success-msg {
+  color: green;
+  font-size: 14px;
+  text-align: center;
+  margin-top: -5px;
+}
+
